@@ -2,6 +2,8 @@
 
 A Windows system tray utility that automatically cleans up clipboard text. Designed for developers who copy shell commands, file paths, and URLs from terminals, documentation, or chat — and paste them without formatting artifacts.
 
+Original macOS project by [steipete/Trimmy](https://github.com/steipete/Trimmy).
+
 ## Features
 
 - **Auto-trim clipboard** — Monitors your clipboard and automatically flattens multi-line shell commands into single lines, removing backslash continuations, broken paths, and indented arguments
