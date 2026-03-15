@@ -31,7 +31,7 @@ echo.
 echo Compiling TrimmyWin...
 echo.
 
-pyinstaller ^
+python -m PyInstaller ^
     --onefile ^
     --windowed ^
     --name TrimmyWin ^

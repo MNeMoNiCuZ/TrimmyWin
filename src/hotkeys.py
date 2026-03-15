@@ -22,12 +22,10 @@ class HotkeyManager:
             keyboard.add_hotkey(
                 "ctrl+shift+v",
                 self._paste_trimmed,
-                suppress=True,
             )
             keyboard.add_hotkey(
                 "ctrl+alt+v",
                 self._paste_original,
-                suppress=True,
             )
             self._registered = True
         except Exception:
